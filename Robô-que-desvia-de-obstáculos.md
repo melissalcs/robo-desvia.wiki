@@ -46,9 +46,13 @@ A chave geral é responsável por ligar e desligar todo o sistema, garantindo se
 
 O uso da caixa de redução nos motores proporciona maior torque e controle de velocidade, evitando movimentos bruscos e melhorando a eficiência nas manobras.
 
-# Imagens do projeto no Tinkercad e na vida real 
+# Imagens do projeto no Tinkercad com dois modos de chave geral
 <img width="818" height="586" alt="image" src="https://github.com/user-attachments/assets/9ae9860a-7f2c-4c5f-8033-e84fc10a9164" />
 
+<img width="1045" height="551" alt="aaaa" src="https://github.com/user-attachments/assets/7e63bc2d-bfd1-4f17-a17c-9264abb77ed6" />
+
+
+## e na vida real 
 
 ![WhatsApp Image 2025-10-04 at 22 08 25](https://github.com/user-attachments/assets/70625dc9-8ca3-488a-8227-375c6a30be53)
 
